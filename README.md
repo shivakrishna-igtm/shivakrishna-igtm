@@ -45,11 +45,16 @@ Outside engineering, I've also **tutored 40+ working professionals in Data Struc
 | Area | Tools & technologies |
 | :--- | :--- |
 | **Languages** | Python · Java · TypeScript · SQL |
-| **Applied AI & LLMs** | RAG · LangChain · LangChain4j · LLM APIs · AI Agents · Embeddings · Vector Search |
-| **Machine Learning** | XGBoost · PyTorch · Feature Engineering · Model Training |
-| **Backend & APIs** | FastAPI · Spring Boot · REST APIs · Microservices |
-| **Data & Pipelines** | PostgreSQL · Redis · Kafka · Apache Spark · Airflow · Databricks |
-| **Cloud & Deployment** | AWS · Azure · Docker · Kubernetes · Amazon Bedrock |
+| **Applied AI & LLMs** | RAG · LangChain · LangChain4j · LangGraph · AI Agents · LLM APIs · Embeddings · Vector Search |
+| **Machine Learning** | PyTorch · XGBoost · LoRA · NumPy · Pandas · Scikit-learn · Feature Engineering · Model Training |
+| **AI Evaluation & Governance** | RAGAS · LangSmith · LLM-as-a-Judge · PII Redaction · Prompt Injection Detection · Groundedness |
+| **AI Infrastructure** | Azure OpenAI · Azure AI Search · Amazon Bedrock |
+| **Backend & APIs** | FastAPI · Spring Boot · REST APIs · Microservices · Pydantic |
+| **Frontend** | React · Angular · TypeScript |
+| **Databases & Caching** | PostgreSQL · Oracle · Redis |
+| **Data & Pipelines** | Apache Kafka · Apache Spark · Apache Airflow · Databricks |
+| **Cloud & Deployment** | AWS · Azure · Amazon EKS · Amazon S3 · Docker · Kubernetes |
+| **Testing & CI/CD** | JUnit · Mockito · GitHub Actions · Spinnaker |
 
 ### `// engineering interests & experiments`
 
