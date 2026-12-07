@@ -80,13 +80,38 @@ I'm passionate about building scalable, reliable, and intelligent software syste
 - **Machine Learning:** Model development, fine-tuning, experiment design, and evaluation benchmarks.
 - **Production Engineering:** Observability, security, reliability, automated testing, and performance monitoring.
 
+
 ### `// featured projects`
+
+#### 🛡️ AI Vendor Risk Assessor
+
+A multi-agent RAG platform designed to automate vendor security assessments through intelligent document retrieval, policy evaluation, and structured risk scoring.
+
+Includes automated evaluation workflows for faithfulness, prompt injection, and structured assessment outputs.
+
+`Python` `LangGraph` `FastAPI` `PostgreSQL` `Pydantic` `Docker` `GitHub Actions`
+
+#### ⚡ Kafka Data Ingestion Pipeline
+
+An event-driven data ingestion pipeline designed for real-time event streaming, asynchronous processing, and scalable data integration using Apache Kafka.
+
+Explores producer-consumer architectures, partitioning, consumer groups, fault tolerance, and reliable message processing.
+
+`Apache Kafka` `Event Streaming` `Distributed Systems` `Data Engineering`
 
 #### 🧠 [Agentic RAG Study Kit](https://github.com/shivakrishna-igtm/Agentic_RAG)
 
 A document question-answering project exploring PDF ingestion, chunking, embeddings, semantic retrieval, and LLM-grounded responses.
 
 `Python` `RAG` `Embeddings` `Groq` `Vector Search`
+
+#### ☁️ AWS Serverless AI Code Generator
+
+An in-development serverless AI application designed to generate code from natural language prompts using AWS-managed services.
+
+API Gateway and Lambda integration completed. Amazon Bedrock integration is pending account access.
+
+`AWS Lambda` `API Gateway` `Amazon Bedrock` `Amazon S3` `CloudWatch` `Python`
 
 <!-- Add more public projects here as you publish them. -->
 
