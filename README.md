@@ -34,8 +34,10 @@ Outside engineering, I've also **tutored 40+ working professionals in Data Struc
 
 | Domain | Impact |
 | :--- | :--- |
-| 🏥 **Healthcare · Quest Analytics** | Accelerated healthcare case preparation from **5 days to under 10 minutes** by building an AI agent end to end across **7 enterprise data sources**. |
-| 🛡️ **Cybersecurity · Securonix** | Reengineered the SnyprEye billing and analytics platform, processing **nearly 2M events daily across 900+ tenants** and reducing reporting data freshness delays by an **estimated 80%**. |
+| 🏥 **Healthcare · Quest Analytics** | Shipped a production RAG agent in **10 weeks**, accelerating healthcare case preparation from **5 days to under 10 minutes** across **7 enterprise data sources**. |
+| 🤖 **AI Engineering · Quest Analytics** | Built automated evaluation pipelines and LLM guardrails, maintaining **90%+ answer faithfulness and 90% retrieval precision**. Developed ingestion and embedding pipelines for **300K+ healthcare documents**. |
+| 🎓 **Machine Learning · University of Central Missouri** | Fine-tuned Llama 3.1 using **LoRA and PyTorch** for a university AI assistant answering **10K+ questions monthly**, saving **20+ staff hours weekly**. |
+| 🛡️ **Cybersecurity · Securonix** | Reengineered the SnyprEye billing and analytics platform, processing **2M+ daily events across 900+ enterprise tenants** and reducing report data delays by an **estimated 80%**. |
 | 🏦 **Banking · JPMorgan Chase** | Resolved a critical reconciliation defect across **12 payment services handling 50M+ monthly transactions** within **48 hours**, preventing delayed settlements. |
 
 ### `// engineering toolkit`
