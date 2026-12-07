@@ -128,7 +128,7 @@ $ focus --now
 > Fine-tuning and model benchmarking experiments
 > Reliable AI services at production scale
 
-#### 🌍 Multi-Agent Travel Assistant on AWS — In Development
+🌍 Multi-Agent Travel Assistant on AWS — In Development
 
 A cloud-native multi-agent system that orchestrates specialized restaurant and accommodation agents through a supervisor agent to deliver personalized travel recommendations.
 
