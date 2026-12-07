@@ -56,6 +56,17 @@ Outside engineering, I've also **tutored 40+ working professionals in Data Struc
 | **Cloud & Deployment** | AWS · Azure · Amazon EKS · Amazon S3 · Docker · Kubernetes |
 | **Testing & CI/CD** | JUnit · Mockito · GitHub Actions · Spinnaker |
 
+### `// certifications`
+
+![AWS](https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+
+**AWS Certified AI Practitioner (AIF-C01)**
+
+- Issuer: Amazon Web Services
+- Issued: December 2026
+- Valid through: December 2029
+- Link -  https://www.credly.com/badges/b8e2df72-70a0-4d97-89f3-16a9c6db34aa/public_url
+
 ### `// engineering interests & experiments`
 
 I'm passionate about building scalable, reliable, and intelligent software systems.
