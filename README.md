@@ -2,7 +2,7 @@
 
 # Hi, I'm Shiva Krishna 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=650&lines=AI+Software+Engineer;Machine+Learning+%7C+LLM+Engineering;AI+Agents+%7C+RAG+%7C+Evaluation;Building+AI+Systems+for+Production)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=650&lines=AI+Software+Engineer;FullStack+Development+%7C+LLM+Engineering;AI+Agents+%7C+RAG+%7C+Evaluation;Building+AI+Systems+for+Production)](https://git.io/typing-svg)
 
 **AI Software Engineer · AI Agents · Python & Java · Distributed Systems**
 
