@@ -18,11 +18,17 @@
 
 ### `// about me`
 
-I'm an **AI Software Engineer with 4 years of experience across Banking, Cybersecurity, and Healthcare**, building software that handles **50M+ payment transactions monthly**.
+I'm an **Software Engineer - AI & Full Stack with 4 years of experience across Banking, Cybersecurity, and Healthcare**, building software that handles **50M+ payment transactions monthly**.
 
-I work at the intersection of **machine learning, LLM applications, and distributed systems**. My interests include **model development, fine-tuning, evaluation benchmarks, agentic AI, and production deployment**.
+I hold a **Master's degree in Artificial Intelligence and Data Science** from the University of Central Missouri and am an **AWS Certified AI Practitioner**.
 
-Outside engineering, I've also **tutored working professionals in Data Structures & Algorithms at Scaler Academy**.
+I work at the intersection of **Software Engineering, Distributed Systems, and Artificial Intelligence**.
+
+My interests include **system design, scalable backend architectures, full-stack development, database optimization, distributed computing, and cloud-native engineering**, alongside AI agents, model development, fine-tuning, and LLM evaluation.
+
+I believe great AI products are built on strong software engineering foundations.
+
+Outside engineering, I've also **tutored 40+ working professionals in Data Structures & Algorithms at Scaler Academy**.
 
 ### `// career highlights`
 
