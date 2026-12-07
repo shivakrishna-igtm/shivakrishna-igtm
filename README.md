@@ -49,16 +49,18 @@ Outside engineering, I've also **tutored 40+ working professionals in Data Struc
 | **Data & Pipelines** | PostgreSQL · Redis · Kafka · Apache Spark · Airflow · Databricks |
 | **Cloud & Deployment** | AWS · Azure · Docker · Kubernetes · Amazon Bedrock |
 
-### `// ml research & experiments`
+### `// engineering interests & experiments`
 
-Currently exploring and developing deeper expertise in:
+I'm passionate about building scalable, reliable, and intelligent software systems.
 
-- **Evaluation & benchmarks:** retrieval precision/recall, faithfulness, answer quality, latency, and cost tradeoffs
-- **Model development:** training workflows, feature engineering, experiment design, and reproducibility
-- **Fine-tuning:** supervised fine-tuning, LoRA/QLoRA, and comparing adapted models against baselines
-- **Production AI:** model serving, observability, failure analysis, and monitoring
-
-> This section describes active learning and experimentation, not a claim that all techniques have been deployed in production.
+- **Software Engineering:** System design, design patterns, clean architecture, and software performance optimization.
+- **Agentic AI:** Multi-agent orchestration, RAG, tool calling, context management, and MCP.
+- **Distributed Systems:** Microservices, event-driven architectures, concurrency, caching, and fault tolerance.
+- **Database Engineering:** Query optimization, indexing, data modeling, and distributed data processing.
+- **Full-Stack Engineering:** Scalable APIs, responsive interfaces, and end-to-end product development.
+- **Cloud & Infrastructure:** Cloud-native architectures, serverless computing, container orchestration, and CI/CD.
+- **Machine Learning:** Model development, fine-tuning, experiment design, and evaluation benchmarks.
+- **Production Engineering:** Observability, security, reliability, automated testing, and performance monitoring.
 
 ### `// featured projects`
 
