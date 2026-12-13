@@ -6,8 +6,8 @@
 
 **AI Software Engineer · AI Agents · Python & Java · Distributed Systems**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivak-krishna/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:shivakrishna.work8@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiva-krishnav/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:iamshivakrishna.volivoju@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shivakrishna-igtm?tab=repositories)
 
 </div>
