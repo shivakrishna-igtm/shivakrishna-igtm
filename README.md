@@ -18,7 +18,7 @@
 
 ### `// about me`
 
-I'm an **Software Engineer - AI & Full Stack with 4 years of experience across Banking, Cybersecurity, and Healthcare**, building software that handles **50M+ payment transactions monthly**.
+I'm a **Software Engineer - AI & Full Stack with 4 years of experience across Banking, Cybersecurity, and Healthcare**, building software that handles **50M+ payment transactions monthly**.
 
 I hold a **Master's degree in Artificial Intelligence and Data Science** from the University of Central Missouri and am an **AWS Certified AI Practitioner**.
 
