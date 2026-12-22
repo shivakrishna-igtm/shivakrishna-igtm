@@ -80,7 +80,7 @@ I'm passionate about building scalable, reliable, and intelligent software syste
 - **Production Engineering:** Observability, security, reliability, automated testing, and performance monitoring.
 
 
-### `// featured projects`
+<!-- ### `// featured projects`
 
 #### 🛡️ AI Vendor Risk Assessor
 
@@ -112,7 +112,7 @@ API Gateway and Lambda integration completed. Amazon Bedrock integration is pend
 
 `AWS Lambda` `API Gateway` `Amazon Bedrock` `Amazon S3` `CloudWatch` `Python`
 
-<!-- Add more public projects here as you publish them. -->
+<!-- Add more public projects here as you publish them. --> -->
 
 ### `// recognition`
 
