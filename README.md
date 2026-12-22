@@ -47,7 +47,6 @@ Outside engineering, I've also **tutored 40+ working professionals in Data Struc
 | **Languages** | Python · Java · TypeScript · SQL |
 | **Applied AI & LLMs** | RAG · LangChain · LangChain4j · LangGraph · AI Agents · LLM APIs · Embeddings · Vector Search |
 | **Machine Learning** | PyTorch · XGBoost · LoRA · NumPy · Pandas · Scikit-learn · Feature Engineering · Model Training |
-| **AI Evaluation & Governance** | RAGAS · LangSmith · LLM-as-a-Judge · PII Redaction · Prompt Injection Detection · Groundedness |
 | **AI Infrastructure** | Azure OpenAI · Azure AI Search · Amazon Bedrock |
 | **Backend & APIs** | FastAPI · Spring Boot · REST APIs · Microservices · Pydantic |
 | **Frontend** | React · Angular · TypeScript |
