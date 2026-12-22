@@ -122,18 +122,9 @@ API Gateway and Lambda integration completed. Amazon Bedrock integration is pend
 
 ```text
 $ focus --now
-> Agentic AI and document intelligence
-> Retrieval and LLM evaluation
-> Fine-tuning and model benchmarking experiments
-> Reliable AI services at production scale
-
-🌍 Multi-Agent Travel Assistant on AWS — In Development
-
-A cloud-native multi-agent system that orchestrates specialized restaurant and accommodation agents through a supervisor agent to deliver personalized travel recommendations.
-
-Exploring agent deployment, tool calling, short-term and long-term memory, session management, serverless APIs, and agent observability using Amazon Bedrock AgentCore.
-
-`Python` `Strands Agents` `Amazon Bedrock` `AgentCore Runtime` `AgentCore Memory` `AWS Lambda` `API Gateway` `Amazon S3` `CloudWatch`
+> Conversation Intelligence:	Speech recognition, speaker identification, real-time processing
+> Sovereign AI:	Fine-tuning, quantization, self-hosting economics
+> Autonomous Agents:	Reliability, tool accuracy, guardrails, human intervention
 ```
 
 ### `// connect`
